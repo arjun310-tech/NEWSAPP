@@ -26,11 +26,11 @@ function App() {
 
         if (isSearchMode && query) {
           // 👉 Search mode
-          url = `https://gnews.io/api/v4/search?q=${query}&page=${page}&pageSize=${pageSize}&apikey=${API_KEY}`;
+          url = `https://gnews.io/api/v4/search?q=${query}&apikey=${API_KEY}`;
           // url = `https://newsapi.org/v2/everything?q=${query}&page=${page}&pageSize=${pageSize}&apiKey=${API_KEY}`;
         } else {
           // 👉 Category mode
-          url = `https://gnews.io/api/v4/top-headlines?category=general&page=${page}&pageSize=${pageSize}&apikey=${API_KEY}`;
+          url = `https://gnews.io/api/v4/top-headlines?category=general&apikey=${API_KEY}`;
           // url = `https://newsapi.org/v2/top-headlines?country=us&category=${category}&page=${page}&pageSize=${pageSize}&apiKey=${API_KEY}`;
         }
 

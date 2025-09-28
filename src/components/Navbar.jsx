@@ -10,7 +10,7 @@ function Navbar({ setCategory }) {
 
   return (
     <nav className="navbar">
-      <h1>📰 News App</h1>
+      <h1>📰 News Apps</h1>
 
       {/* Hamburger icon */}
       <span className="menu-icon" onClick={() => setIsOpen(!isOpen)}>
